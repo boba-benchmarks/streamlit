@@ -87,7 +87,7 @@ runs:
 
         sudo unzip -o "$PROTOC_ZIP" -d /usr/local bin/protoc
         sudo unzip -o "$PROTOC_ZIP" -d /usr/local 'include/*'
-        sudo ln -s /usr/local/bin/protoc /usr/bin/protoc
+        sudo ln -sf /usr/local/bin/protoc /usr/bin/protoc
         # Print out your System's protoc version:
         protoc --version
       shell: bash
